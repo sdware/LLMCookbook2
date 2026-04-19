@@ -1,0 +1,4 @@
+strategy,accuracy,f1,precision,recall,unknown_rate
+zero_shot,0.667,0.583,0.778,0.467,0.3
+few_shot,0.6,0.667,0.571,0.8,0.1
+chain_of_thought,0.5,0.0,0.0,0.0,0.967
